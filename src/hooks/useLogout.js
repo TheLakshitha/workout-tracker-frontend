@@ -12,7 +12,7 @@ export const useLogout = ()  => {
 
         //dispatch logout function
         dispatch({type: 'LOGOUT'})
-        workoutDispatch({type: 'SET_WORKOUTS', payload: null})
+        workoutDispatch({type: 'SET_WORKOUT', payload: null})
     }
 
     return {logout}

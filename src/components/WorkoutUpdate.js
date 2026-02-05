@@ -22,7 +22,7 @@ const WorkoutUpdate = ({ workout, setSelectedWorkout }) => {
 
     const updatedWorkout = { title, load, reps };
 
-    const response = await fetch('/api/workouts/' + workout._id, {
+    const response = await fetch(`${process.env.REACT_APP_BACKEND_URL}/api/workouts/` + workout._id, {
       method: 'PATCH',
       body: JSON.stringify(updatedWorkout),
       headers: {
